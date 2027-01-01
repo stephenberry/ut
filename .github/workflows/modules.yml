@@ -45,10 +45,10 @@ jobs:
 
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-    - uses: lukka/get-cmake@4a7d025fc60f00db0c7b44ebf783d19b52444830 # v4.4.1
+    - uses: lukka/get-cmake@bfa51c43844b33e09e8759b33b95d6b66f879944 # v4.5.2
 
     - name: "Build & Test"
-      uses: lukka/run-cmake@5d55ea7949e25f69f0ecb516d8d572297e03a956 # v10.9
+      uses: lukka/run-cmake@76658db15ceac8e3f1de7c7f700a7d824914048a # v10.10
       env:
           CC: ${{ matrix.cc }}
           CXX: ${{ matrix.cxx }}
